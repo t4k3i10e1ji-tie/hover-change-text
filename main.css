@@ -1,0 +1,40 @@
+a {
+  width: 200px;
+  height: 100px;
+  line-height: 100px;
+  border-radius: 30px;
+  background-color: #0cf;
+  display: inline-block;
+  overflow: hidden;
+  text-decoration: none;
+  position: relative;
+}
+
+span {
+  position: absolute;
+  left: 0;
+  display: block;
+  text-align: center;
+  height: 100%;
+  width: 100%;
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+span:nth-child(1) {
+  top: 0;
+}
+
+span:nth-child(2) {
+  top: -100%;
+}
+
+a:hover span:nth-child(1) {
+  top: 100%;
+}
+
+a:hover span:nth-child(2) {
+  top: 0;
+}
